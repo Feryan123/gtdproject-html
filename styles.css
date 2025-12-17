@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+h1 {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 5px;
+}   
+h2 {
+    text-align: center;
+    font-weight: 50;
+    color: #5C5C5C;
+}
+.profile{
+    margin: 50px auto;
+}
+.profile_img{
+    margin: 30px auto;
+    border-radius: 50%;
+    display: block;
+    object-fit: cover;
+    width: 150px;
+}
+.container {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.25);
+    background-color: white;
+    padding: 25px;
+    margin: 0 auto;
+    width: 75%;
+    border-radius: 7px;
+    margin-bottom: 50px;
+    transition: 0.5s;
+    overflow: hidden;
+}
+.container h1 {
+    text-align: left;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+.container p {
+    margin: 10px 0px;
+    text-align: justify;
+}
+.container::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+.skills-col {
+    float: left;
+    width: 30%;
+    margin-right: 2%;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #A4D4FC;
+    text-align: center;
+    transition: 0.5s;
+}
+.progress {
+    width: 75%;
+    margin: 10px auto;
+    height: 15px;
+    background: #e0e0e0;
+    border-radius: 10px;
+}
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(to right, rgb(96, 221, 92) 0%, #31b619 100%);
+    width: 0;
+    border-radius: 10px;
+    transition: width 1s ease-in-out;
+}
+.skills-col p {
+    font-size: 20px;
+    font-weight: 550;
+    text-align: center;
+}
+.project-col {
+    text-align: left;
+    float: left;
+    width: 45%;
+    margin-right: 2%;
+    box-sizing: border-box;
+    border-radius: 10px;
+    transition: 0.5s;
+    margin-left: 25px;
+}
+.project-col h1 {
+    color: #454545;
+    font-size: 20px;
+}
+.project-col p {
+    color: #858585;
+}
+.project-col img {
+    width: 16px;
+    height: auto;
+    margin-right: 7px;
+}
+.image {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.25);
+    background-color: white;
+    padding: 25px;
+    margin: 0 auto 50px auto;
+    width: 320px;
+    height: 320px;
+    border-radius: 7px;
+    transition: 0.5s;
+    position: relative;
+    overflow: hidden;
+}
+.hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 400px;
+    height: 400px;
+    background-image: url(Images/it.jpg);
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+.image:hover .hover {
+    opacity: 1;
+}
+.image h1{
+    font-size: 25px;
+    margin-bottom: 15px;
+    position: relative;
+    z-index: 1;
+}
+.image p{
+    margin: 10px 0px;
+    position: relative;
+    z-index: 1;
+}
+.image:hover p{
+    opacity: 0;
+}
